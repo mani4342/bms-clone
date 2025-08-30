@@ -1,0 +1,77 @@
+.header_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.logo__search_bar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 130px;
+}
+
+.search_container {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.search_icon {
+  color: #818181;
+  position: absolute;
+  top: 6px;
+  left: 20px;
+}
+
+.search_bar {
+  height: 30px;
+  width: 500px;
+  border-radius: 5px;
+  border: 1px solid #ebebeb;
+  margin-left: 15px;
+}
+
+.search_bar::placeholder {
+  padding-left: 40px;
+  color: #818181;
+}
+
+.city__sign_up {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-right: 130px;
+}
+
+.sign_in_button {
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  background-color: #eb4f4a;
+  padding: 10px 20px;
+  margin: 0 10px;
+}
+
+.city {
+  margin: 0 10px;
+}
+
+.drop_down_icon {
+  margin: 0 10px;
+}
+
+.city:hover {
+  cursor: pointer;
+}
+
+.drop_down_icon {
+  cursor: pointer;
+}
+
+.sign_in_button:hover {
+  cursor: pointer;
+  background-color: #be3b37;
+}

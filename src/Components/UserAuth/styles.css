@@ -1,0 +1,221 @@
+.user_auth_container {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  background: rgb(0, 0, 0, 0.7);
+}
+
+.user_auth_container .sub_container {
+  position: relative;
+  background-color: white;
+  width: calc(100% / 3.5);
+  height: 80%;
+  border-radius: 10px;
+}
+
+.user_auth_container .sub_container .window_close {
+  position: absolute;
+  top: 4%;
+  right: 8%;
+}
+
+.user_auth_container .sub_container .window_close:hover {
+  cursor: pointer;
+}
+
+.user_auth_container .sub_container .get_started {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  transform: translate(-50%, 0);
+}
+
+.auth_options_container {
+  position: absolute;
+  transform: translate(-50%, 0);
+  top: 15%;
+  left: 50%;
+  width: 100%;
+}
+
+.or_container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  color: #929292;
+}
+
+.auth_options_sub_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  /* border: 1px black solid; */
+}
+
+.auth_options_sub_container p {
+  margin-left: 30%;
+}
+
+.auth_options_container .google_login,
+.email_login,
+.apple_login {
+  position: relative;
+  border: 1px solid black;
+  margin: 0 50px;
+  padding: 10px 0;
+  border-radius: 5px;
+  color: #5e5c61;
+  font-weight: 500;
+  font-family: Arial;
+  margin-bottom: 20px;
+  padding: 12px 0;
+}
+
+.auth_options_container .google_login:hover,
+.email_login:hover,
+.apple_login:hover {
+  border: 1px solid white;
+  cursor: pointer;
+  background-color: #f8f4f4;
+}
+
+.auth_options_container .email_icon {
+  position: absolute;
+  left: 5%;
+  bottom: 25%;
+}
+
+.auth_options_container .google_icon {
+  position: absolute;
+  left: 5%;
+  bottom: 25%;
+}
+
+.auth_options_container .apple_icon {
+  position: absolute;
+  left: 5%;
+  bottom: 25%;
+  color: black;
+}
+
+.phone_auth {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  /* border: 1px black solid; */
+  height: 40%;
+  width: 100%;
+}
+
+.phone_auth .country_flag {
+  position: absolute;
+  top: 25%;
+  left: 50px;
+  transform: translate(0, -50%);
+}
+
+.phone_auth .country_code {
+  position: absolute;
+  top: 25%;
+  left: 70px;
+  transform: translate(0, -50%);
+}
+
+.phone_auth .phone_input {
+  position: absolute;
+  top: 25%;
+  left: 104px;
+  transform: translate(0, -40%);
+  width: 65%;
+  height: 30px;
+  text-indent: 0;
+  border: none;
+  border-bottom: 0.4px solid #9b9b9b;
+  padding-left: 0.1px;
+  font-size: 1rem;
+}
+
+.phone_auth .phone_input::placeholder {
+  font-size: 1rem;
+  padding-left: 0;
+}
+
+.phone_auth .phone_input:focus {
+  outline: none;
+  border-bottom: 0.4px solid red;
+}
+
+.phone_auth .phone_input:focus::placeholder {
+  color: transparent;
+}
+
+.continue_button {
+  position: absolute;
+  top: 88%;
+  left: 10%;
+  width: 80%;
+  height: 45px;
+  background-color: #cccccc;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 1rem;
+  font-weight: bold;
+  display: none;
+  transition: all 0.3s;
+}
+
+.email_login_container .back_button {
+  position: absolute;
+  top: 4%;
+  left: 6%;
+  cursor: pointer;
+}
+
+.email_login_container h2 {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+}
+
+.email_login_container .email {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  font-size: 0.8rem;
+}
+
+.email_login_container .email_input {
+  position: absolute;
+  top: 35%;
+  left: 10%;
+  height: 30px;
+  width: 80%;
+  border: 0.4px solid #9b9b9b;
+  border-radius: 5px;
+  font-size: 1rem;
+  text-indent: 8px;
+}
+
+.email_login_container .invalid_email {
+  position: absolute;
+  top: calc(35% + 40px);
+  left: 10%;
+  font-size: 0.8rem;
+  display: none;
+  color: red;
+}
+
+.email_login_container .email_input:focus {
+  outline: none;
+}
+
+.email_login_container .continue_button {
+  display: initial;
+}

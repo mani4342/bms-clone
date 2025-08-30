@@ -1,0 +1,80 @@
+.promotions_banner_container {
+  background-color: #e4e4e4;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.promotions_list {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  overflow-x: hidden;
+  padding-left: 130px;
+  scroll-behavior: smooth;
+  transition: all 1s;
+  position: relative;
+}
+
+.promotion_item {
+  cursor: pointer;
+  transition: all 1s;
+}
+
+.promotion_item .promotion_image {
+  width: 1260px;
+  border-radius: 10px;
+}
+
+.promotions_banner_container .promotion_items_navigator_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  top: 85%;
+  height: 10px;
+}
+
+.promotion_items_navigator_container .promotion_items_navigator {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: #9b9486;
+  cursor: pointer;
+}
+
+.promotion_items_navigator_container .__active {
+  height: 9px;
+  width: 9px;
+  border-radius: 50%;
+  background-color: #ffffff;
+}
+
+.promotions_banner_container button {
+  position: absolute;
+  color: #ffffff;
+  background-color: #000000;
+  border: none;
+  opacity: 0.5;
+  width: 40px;
+  height: 40px;
+}
+
+.promotions_banner_container button:hover {
+  opacity: 0.8;
+  cursor: pointer;
+  transition: all 0.2s ease 0s;
+}
+
+.promotions_banner_container .scroll_left_button {
+  z-index: 10;
+  right: calc(100% - 40px);
+  border-radius: 0 5px 5px 0;
+}
+
+.promotions_banner_container .scroll_right_button {
+  z-index: 10;
+  left: calc(100% - 40px);
+  border-radius: 5px 0 0 5px;
+}
